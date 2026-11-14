@@ -2,3 +2,6 @@
 .wrangler/
 node_modules/
 *.log
+
+# Scratch folder that Claude chat file-delivery drops here
+images/Claude outputs/
